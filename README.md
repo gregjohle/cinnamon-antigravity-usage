@@ -25,7 +25,7 @@ Clone this repository into your Cinnamon applets directory:
 
 ```bash
 git clone https://github.com/gregjohle/cinnamon-antigravity-usage.git \
-  ~/.local/share/cinnamon/applets/antigravity-usage@local
+  ~/.local/share/cinnamon/applets/antigravity-usage@gregjohle
 ```
 
 Then enable it:

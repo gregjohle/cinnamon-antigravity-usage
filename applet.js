@@ -4,7 +4,7 @@ const Gio = imports.gi.Gio;
 const St = imports.gi.St;
 const Settings = imports.ui.settings;
 
-const UUID = "antigravity-usage@local";
+const UUID = "antigravity-usage@gregjohle";
 
 const COLOR_GOOD = "antigravity-usage-green";
 const COLOR_WARNING = "antigravity-usage-yellow";

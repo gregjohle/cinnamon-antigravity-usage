@@ -1,7 +1,7 @@
 {
-    "uuid": "antigravity-usage@local",
+    "uuid": "antigravity-usage@gregjohle",
     "name": "Antigravity Usage Monitor",
     "description": "Display Antigravity CLI account quota usage (5-hour and weekly)",
     "version": "1.0.0",
-    "author": "local"
+    "author": "gregjohle"
 }
